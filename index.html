@@ -1114,7 +1114,8 @@ const THEME_DATA = [
   { id:'u21', code:'u21', name:'Gilt Archive', description:'Ivory · antique gold · warm shadow with heritage trust and ceremonial polish.', tags:['light','luxury','classic','ornate','warm','user-import'], family:'Classic / Luxury / Heritage', bestFor:['law-firm','finance','heritage-brand','museum-site'] },
   { id:'u22', code:'u22', name:'Storm System', description:'Slate grey · steel · cold white with disciplined B2B seriousness and operational clarity.', tags:['dark','neutral','strong','corporate','clean','user-import'], family:'Dark / Professional / Editorial', bestFor:['corporate','logistics','b2b','operations-portal'] },
   { id:'u23', code:'u23', name:'Citrus Drop', description:'Bright white · lemon · lime zest with energetic startup brightness and food-app immediacy.', tags:['light','vibrant','fresh','playful','bold','user-import'], family:'Soft / Pastel / Creative', bestFor:['food-brand','startup','app-ui','creator-campaign'] },
-  { id:'u24', code:'u24', name:'Velvet Underground', description:'Deep plum · burgundy · dusty mauve with moody editorial glamour and boutique music-scene tension.', tags:['dark','moody','rich','feminine','dramatic','user-import'], family:'Dark / Luxury / Premium', bestFor:['beauty-editorial','music-brand','editorial','night-event'] }
+  { id:'u24', code:'u24', name:'Velvet Underground', description:'Deep plum · burgundy · dusty mauve with moody editorial glamour and boutique music-scene tension.', tags:['dark','moody','rich','feminine','dramatic','user-import'], family:'Dark / Luxury / Premium', bestFor:['beauty-editorial','music-brand','editorial','night-event'] },
+  { id:'u25', code:'u25', name:'Raspberry Lemonade', description:'Blue raspberry · lemon yellow · lemon cream with a tart, ice-cold summer brightness and one drop of raspberry.', tags:['light','vibrant','fresh','playful','blue','yellow','user-import'], family:'Soft / Pastel / Creative', bestFor:['food-brand','summer-campaign','app-ui','creator-campaign'] }
 ];
 
 const STORAGE_KEY = 'theme-organizer-state-v1';
@@ -2111,7 +2112,8 @@ function typeProfile(theme) {
     u21: { displayFont:"'Playfair Display SC', serif", bodyFont:"'Libre Baskerville', serif", displayWeight:400, bodyWeight:400, displaySpacing:'0.08em', bodySpacing:'0em', displayTransform:'none', note:'Imported theme: classic light luxury heritage system.' },
     u22: { displayFont:"'Josefin Sans', sans-serif", bodyFont:"'Josefin Sans', sans-serif", displayWeight:300, bodyWeight:300, displaySpacing:'0.12em', bodySpacing:'0.02em', displayTransform:'uppercase', note:'Imported theme: dark corporate editorial system.' },
     u23: { displayFont:"'Syne', sans-serif", bodyFont:"'Josefin Sans', sans-serif", displayWeight:800, bodyWeight:300, displaySpacing:'0.03em', bodySpacing:'0.02em', displayTransform:'none', note:'Imported theme: bright playful startup system.' },
-    u24: { displayFont:"'Playfair Display', serif", bodyFont:"'Playfair Display', serif", displayWeight:400, bodyWeight:400, displaySpacing:'0em', bodySpacing:'0em', displayTransform:'none', note:'Imported theme: moody editorial beauty system.' }
+    u24: { displayFont:"'Playfair Display', serif", bodyFont:"'Playfair Display', serif", displayWeight:400, bodyWeight:400, displaySpacing:'0em', bodySpacing:'0em', displayTransform:'none', note:'Imported theme: moody editorial beauty system.' },
+    u25: { displayFont:"'Syne', sans-serif", bodyFont:"'Josefin Sans', sans-serif", displayWeight:800, bodyWeight:300, displaySpacing:'-0.01em', bodySpacing:'0.01em', displayTransform:'none', note:'Imported theme: blue and yellow raspberry lemonade system. Source design system sets Bricolage Grotesque and Figtree, which this page does not ship; Syne and Josefin Sans stand in.' }
   };
   return profiles[theme.id] || {
     displayFont:"'DM Mono', monospace",

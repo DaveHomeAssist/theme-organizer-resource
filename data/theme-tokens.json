@@ -462,5 +462,13 @@
     "accent": "#8c1c3c",
     "muted": "#a88a9e",
     "accent2": "#b08a9e"
+  },
+  "u25": {
+    "bg": "#fffbe3",
+    "surface": "#e4f0ff",
+    "text": "#0b2a5b",
+    "accent": "#1f5fd6",
+    "muted": "#3f5e94",
+    "accent2": "#ffd93b"
   }
 }

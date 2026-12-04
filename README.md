@@ -6,7 +6,7 @@ A browsable, filterable theme gallery and comparison tool for selecting and eval
 
 ## What it does
 
-- Browse 58 themes organized by family (gallery, project-derived, user imports)
+- Browse 59 themes organized by family (gallery, project-derived, user imports)
 - Filter by mood, family, status, tags, and free-text search
 - Compare up to 4 themes side-by-side in the comparison tray
 - Inspect typography, color tokens, and usage recommendations per theme
@@ -66,7 +66,7 @@ These are stored in localStorage state, not in `THEME_DATA`:
 |--------|-------|--------|
 | `t` | `t1`–`t30` | Gallery themes (curated set) |
 | `p` | `p1`–`p8` | Project-derived themes (pulled from active repos) |
-| `u` | `u5`–`u24` | User-imported themes. Display code is `u5`–`u24`. The family name is the theme's own `family`, not the gallery theme that shares the number. |
+| `u` | `u5`–`u25` | User-imported themes. Display code is `u5`–`u25`. The family name is the theme's own `family`, not the gallery theme that shares the number. |
 
 ### Theme families
 
@@ -122,7 +122,7 @@ These are stored in localStorage state, not in `THEME_DATA`:
 }
 ```
 
-`bg`, `surface`, `text`, and `accent` are required. `muted` and `accent2` are optional and used by the preview, the CSS custom properties, and the Tailwind `theme.extend.colors` snippet. `t1`–`t30` were read from `archive/themes_sortable_30.html`. `p1`–`p8` and `u5`–`u24` were authored from each theme's name and description. A theme with no entry, or a missing file, keeps the computed description palette and is not marked as a real token. `tools/validate_theme_tokens.py` checks the file against `THEME_DATA`.
+`bg`, `surface`, `text`, and `accent` are required. `muted` and `accent2` are optional and used by the preview, the CSS custom properties, and the Tailwind `theme.extend.colors` snippet. `t1`–`t30` were read from `archive/themes_sortable_30.html`. `p1`–`p8` and `u5`–`u25` were authored from each theme's name and description. A theme with no entry, or a missing file, keeps the computed description palette and is not marked as a real token. `tools/validate_theme_tokens.py` checks the file against `THEME_DATA`.
 
 ## State persistence
 
